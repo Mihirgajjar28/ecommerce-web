@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Your Cart</h2>
+
+{% for item in cart_items %}
+
+<div class="cart-item">
+
+    <h3>{{ item.product.name }}</h3>
+
+    <p>Quantity: {{ item.quantity }}</p>
+
+    <p>Subtotal: ₹{{ item.subtotal }}</p>
+
+    <a href="/remove/{{ item.product.id }}">Remove</a>
+
+</div>
+
+{% endfor %}
+
+<h2>Total: ₹{{ total }}</h2>
+
+<a class="btn" href="/checkout">Checkout</a>
+
+{% endblock %}

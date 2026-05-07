@@ -1,0 +1,94 @@
+/* ===== PAGE ===== */
+
+body{
+    background:#0f172a;
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    color:white;
+}
+
+/* ===== FORM CONTAINER ===== */
+
+form{
+    background:#1e293b;
+    padding:40px;
+    width:400px;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+    border:1px solid #334155;
+}
+
+/* ===== HEADING ===== */
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#38bdf8;
+}
+
+/* ===== INPUTS ===== */
+
+input,
+textarea{
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+    font-size:16px;
+    border:1px solid #334155;
+}
+
+/* ===== TEXTAREA ===== */
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+/* ===== PLACEHOLDER ===== */
+
+input::placeholder,
+textarea::placeholder{
+    color:#94a3b8;
+}
+
+/* ===== BUTTON ===== */
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#38bdf8;
+    color:#0f172a;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* ===== BUTTON HOVER ===== */
+
+button:hover{
+    background:#0ea5e9;
+    transform:scale(1.03);
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:500px){
+
+    form{
+        width:90%;
+        padding:25px;
+    }
+
+}
